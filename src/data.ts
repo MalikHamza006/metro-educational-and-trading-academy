@@ -13,7 +13,6 @@ export const COURSES: Course[] = [
     level: 'Beginner to Professional',
     rating: 4.9,
     studentsCount: 2450,
-    price: 'PKR 25,000',
     certification: 'Certified Financial Markets Practitioner (CFMP)',
     instructor: {
       name: 'Haris Munir',
@@ -80,7 +79,6 @@ export const COURSES: Course[] = [
     level: 'Intermediate',
     rating: 4.8,
     studentsCount: 920,
-    price: 'PKR 18,000',
     certification: 'Certified Security Analyst (CSA)',
     instructor: {
       name: 'Dr. Shahzad Amin',
@@ -133,7 +131,6 @@ export const COURSES: Course[] = [
     level: 'Beginner to Advanced',
     rating: 4.85,
     studentsCount: 1150,
-    price: 'PKR 20,000',
     certification: 'Full-Stack Certified Engineer (FSCE)',
     instructor: {
       name: 'Engr. Bilal Khalid',
@@ -186,7 +183,6 @@ export const COURSES: Course[] = [
     level: 'Beginner to Intermediate',
     rating: 4.75,
     studentsCount: 780,
-    price: 'PKR 15,000',
     certification: 'KPI Specialist Certification (KSC)',
     instructor: {
       name: 'Saira Ahmed',
@@ -232,7 +228,6 @@ export const COURSES: Course[] = [
     level: 'Beginner to Professional',
     rating: 4.8,
     studentsCount: 890,
-    price: 'PKR 12,000',
     certification: 'Professional Graphic Architect (PGA)',
     instructor: {
       name: 'Kamran Raza',
@@ -270,7 +265,6 @@ export const COURSES: Course[] = [
     level: 'Beginner to Advanced',
     rating: 4.85,
     studentsCount: 710,
-    price: 'PKR 15,000',
     certification: 'Cinematic Post-Production Engineer (CPPE)',
     instructor: {
       name: 'Asad Ali',
@@ -308,7 +302,6 @@ export const COURSES: Course[] = [
     level: 'Beginner to Intermediate',
     rating: 4.7,
     studentsCount: 650,
-    price: 'PKR 18,000',
     certification: 'E-commerce Trade Specialist (ETS)',
     instructor: {
       name: 'Zane Malik',
@@ -346,7 +339,6 @@ export const COURSES: Course[] = [
     level: 'Intermediate to Advanced',
     rating: 4.9,
     studentsCount: 1340,
-    price: 'PKR 12,000',
     certification: 'METRO Educational & Trading Academy IELTS Band Readiness Certificate',
     instructor: {
       name: 'Prof. Maria Baig',
@@ -384,7 +376,6 @@ export const COURSES: Course[] = [
     level: 'Beginner',
     rating: 4.6,
     studentsCount: 410,
-    price: 'PKR 8,000',
     certification: 'Digital Literacy Certificate (DLC)',
     instructor: {
       name: 'Ayesha Khan',
@@ -422,7 +413,6 @@ export const COURSES: Course[] = [
     level: 'O-Level Students',
     rating: 4.88,
     studentsCount: 950,
-    price: 'Contact for Fee Structure',
     certification: 'CIE Exam Preparedness Certificate',
     instructor: {
       name: 'Sir Farhan Qadri',
@@ -460,7 +450,6 @@ export const COURSES: Course[] = [
     level: 'A-Level Students',
     rating: 4.92,
     studentsCount: 880,
-    price: 'Contact for Fee Structure',
     certification: 'CIE Advanced Level Certificate',
     instructor: {
       name: 'Dr. Tariq Jamil',
@@ -497,7 +486,6 @@ export const COURSES: Course[] = [
     level: '9th & 10th Grade Board Aspirants',
     rating: 4.82,
     studentsCount: 1650,
-    price: 'PKR 6,000 / Session',
     certification: 'METRO Educational & Trading Academy Board Score Excellence Achievement',
     instructor: {
       name: 'Sir Amjad Bashir',

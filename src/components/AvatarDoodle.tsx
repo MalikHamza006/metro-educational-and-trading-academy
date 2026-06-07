@@ -9,11 +9,11 @@ interface AvatarDoodleProps {
 export const AvatarDoodle = ({ name, size = 44, className = "" }: AvatarDoodleProps) => {
   // Select thematic palettes and doodle models based on a string character hash
   const colors = [
-    { bg: "from-blue-600/10 to-indigo-600/10", border: "border-indigo-500/20", text: "text-indigo-400" },
-    { bg: "from-emerald-600/10 to-teal-600/10", border: "border-teal-500/20", text: "text-teal-400" },
-    { bg: "from-[#FF4D4D]/15 to-red-600/10", border: "border-red-500/20", text: "text-primary-red" },
-    { bg: "from-purple-600/10 to-fuchsia-600/10", border: "border-fuchsia-500/20", text: "text-fuchsia-400" },
-    { bg: "from-sky-600/10 to-cyan-600/10", border: "border-cyan-500/20", text: "text-cyan-400" }
+    { bg: "from-red-600/10 to-red-100/10", border: "border-primary-red/20", text: "text-primary-red" },
+    { bg: "from-red-500/5 to-white", border: "border-red-500/15", text: "text-primary-red" },
+    { bg: "from-red-600/15 to-white", border: "border-red-500/25", text: "text-primary-red" },
+    { bg: "from-white to-red-500/5", border: "border-red-500/10", text: "text-primary-red" },
+    { bg: "from-red-500/10 to-red-600/5", border: "border-red-500/20", text: "text-primary-red" }
   ];
 
   const initial = name.charAt(0).toUpperCase();
@@ -86,7 +86,7 @@ export const AvatarDoodle = ({ name, size = 44, className = "" }: AvatarDoodlePr
       {doodleDrawer(color.text)}
       
       {/* Small floating human signifier / letter badge made translucent to look incredibly editorial */}
-      <span className="absolute bottom-1 right-1 bg-slate-950/80 px-1 py-0.5 rounded text-[8px] font-mono leading-none tracking-tight text-white border border-white/5 opacity-80 select-none">
+      <span className="absolute bottom-1 right-1 bg-[#FAF9F9] px-1 py-0.5 rounded text-[8px] font-mono leading-none tracking-tight text-slate-800 border border-red-500/10 opacity-90 select-none font-bold">
         {initial}
       </span>
     </div>

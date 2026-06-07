@@ -104,32 +104,32 @@ export default function TradingDashboard({ isHeroCompact = false }: { isHeroComp
   };
 
   return (
-    <div id="trading-dashboard" className="glass-card rounded-2xl p-4 sm:p-6 border-red-500/10 shadow-2xl relative overflow-hidden">
+    <div id="trading-dashboard" className="bg-[#FAF9F9] rounded-2xl p-4 sm:p-6 border border-red-500/10 shadow-sm relative overflow-hidden">
       {/* Decorative pulse background */}
       <div className="absolute top-0 right-0 w-80 h-80 bg-red-600/5 rounded-full filter blur-[100px] pointer-events-none" />
       
       {/* Header bar */}
-      <div className="flex flex-col md:flex-row items-center md:items-center justify-between gap-4 border-b border-white/5 pb-4 sm:pb-5 mb-4 sm:mb-5">
+      <div className="flex flex-col md:flex-row items-center md:items-center justify-between gap-4 border-b border-red-500/10 pb-4 sm:pb-5 mb-4 sm:mb-5">
         <div className="flex flex-col sm:flex-row items-center gap-3 w-full md:w-auto text-center sm:text-left">
-          <div className="p-2.5 bg-red-600/10 rounded-xl border border-red-600/20 text-primary-red shrink-0">
+          <div className="p-2.5 bg-red-600/10 rounded-xl border border-red-500/15 text-primary-red shrink-0">
             <Activity className="w-5 h-5 animate-pulse" />
           </div>
           <div className="space-y-1">
             <div className="flex flex-col sm:flex-row items-center justify-center sm:justify-start gap-2">
-              <h3 className="font-display font-medium text-base sm:text-lg text-white">Institutional Execution Simulator</h3>
-              <span className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded text-[10px] font-mono font-medium bg-green-500/10 text-green-400 border border-green-500/15 whitespace-nowrap">
-                <span className="w-1.5 h-1.5 rounded-full bg-green-500 animate-ping" />
+              <h3 className="font-display font-extrabold text-base sm:text-lg text-slate-950">Institutional Execution Simulator</h3>
+              <span className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded text-[10px] font-mono font-bold bg-red-600/10 text-primary-red border border-red-500/15 whitespace-nowrap">
+                <span className="w-1.5 h-1.5 rounded-full bg-red-500 animate-pulse" />
                 LIVE PRICE FEED
               </span>
             </div>
-            <p className="text-xs text-slate-400">Simulate market order executions and real-time margin calculations.</p>
+            <p className="text-xs text-slate-600">Simulate market order executions and real-time margin calculations.</p>
           </div>
         </div>
-        <div className="flex items-center justify-center gap-2 self-stretch md:self-auto bg-slate-900/80 p-1 rounded-xl border border-white/5 font-mono text-[11px]">
+        <div className="flex items-center justify-center gap-2 self-stretch md:self-auto bg-white p-1 rounded-xl border border-red-500/10 font-mono text-[11px]">
           <button 
             type="button"
             onClick={() => setIsSimulating(!isSimulating)}
-            className={`px-3 py-1.5 rounded-lg transition-all flex items-center justify-center gap-1.5 cursor-pointer w-full md:w-auto ${isSimulating ? 'bg-red-600/10 text-primary-red border border-red-500/20' : 'text-slate-400 hover:text-white'}`}
+            className={`px-3 py-1.5 rounded-lg transition-all flex items-center justify-center gap-1.5 cursor-pointer w-full md:w-auto font-bold ${isSimulating ? 'bg-red-600/10 text-primary-red border border-red-500/15' : 'text-slate-500 hover:text-slate-800'}`}
           >
             <Activity className={`w-3.5 h-3.5 ${isSimulating ? 'animate-spin' : ''}`} />
             {isSimulating ? 'FEED ACTIVE' : 'FEED PAUSED'}
@@ -141,7 +141,7 @@ export default function TradingDashboard({ isHeroCompact = false }: { isHeroComp
         {/* Left column: FX Pairs list */}
         <div className={isHeroCompact ? "col-span-12 md:col-span-4 flex flex-col justify-between space-y-4 h-full" : "col-span-12 md:col-span-4 lg:col-span-3 flex flex-col justify-between space-y-4 h-full"}>
           <div className="space-y-3 w-full">
-            <span className="text-xs font-mono font-medium text-slate-400 uppercase tracking-wider block mb-2">Market Watch</span>
+            <span className="text-xs font-mono font-bold text-slate-500 uppercase tracking-wider block mb-2">Market Watch</span>
             <div className={isHeroCompact ? "grid grid-cols-1 sm:grid-cols-2 md:grid-cols-1 gap-2.5" : "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-2.5"}>
               {pairs.map((p) => {
                 const isActive = p.symbol === selectedPair.symbol;
@@ -151,19 +151,19 @@ export default function TradingDashboard({ isHeroCompact = false }: { isHeroComp
                     onClick={() => setSelectedPair(p)}
                     className={`p-3.5 rounded-xl text-left border transition-all duration-200 cursor-pointer w-full ${
                       isActive 
-                        ? 'bg-slate-800/80 border-red-500/40 shadow-lg shadow-red-950/10' 
-                        : 'bg-slate-900/30 border-white/5 hover:border-white/10 hover:bg-slate-800/30'
+                        ? 'bg-white border-primary-red/40 shadow-sm' 
+                        : 'bg-white border-red-500/5 hover:border-red-500/15 hover:bg-[#FAF9F9]'
                     }`}
                   >
                     <div className="flex justify-between items-center mb-1">
-                      <span className="font-display font-medium text-sm text-white">{p.symbol}</span>
-                      <span className={`text-[10px] font-semibold px-1.5 py-0.5 rounded ${p.up ? 'bg-green-500/10 text-green-400' : 'bg-red-500/10 text-primary-red'}`}>
+                      <span className="font-display font-bold text-sm text-slate-900">{p.symbol}</span>
+                      <span className={`text-[10px] font-bold px-1.5 py-0.5 rounded ${p.up ? 'bg-red-500/10 text-primary-red' : 'bg-red-500/5 text-primary-red'}`}>
                         {p.change}
                       </span>
                     </div>
                     <div className="flex justify-between items-center mt-1.5">
-                      <span className="font-mono text-base font-semibold tracking-tight text-white">{p.price}</span>
-                      <span className="text-[10px] text-slate-400 font-mono">Spread: {p.spread}</span>
+                      <span className="font-mono text-base font-extrabold tracking-tight text-slate-950">{p.price}</span>
+                      <span className="text-[10px] text-slate-500 font-mono">Spread: {p.spread}</span>
                     </div>
                   </button>
                 );
@@ -171,19 +171,19 @@ export default function TradingDashboard({ isHeroCompact = false }: { isHeroComp
             </div>
           </div>
 
-          <div className="p-4 bg-slate-900/40 rounded-xl border border-white/5 space-y-3">
-            <div className="flex items-center gap-2 text-xs font-mono text-slate-400">
-              <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
-              <span className="font-semibold text-white/90">Capital Risk Monitor</span>
+          <div className="p-4 bg-white rounded-xl border border-red-500/10 space-y-3 shadow-sm">
+            <div className="flex items-center gap-2 text-xs font-mono text-slate-500">
+              <ShieldCheck className="w-4 h-4 text-primary-red shrink-0" />
+              <span className="font-bold text-slate-800">Capital Risk Monitor</span>
             </div>
             <div className="grid grid-cols-2 gap-2 font-mono text-left">
-              <div className="p-2.5 bg-slate-950/50 rounded-lg border border-white/5 flex flex-col justify-between">
-                <span className="text-[9px] text-slate-400 font-medium uppercase tracking-wider">Leverage Max</span>
-                <span className="text-xs font-bold text-white shrink-0 mt-1">1:100 Premium</span>
+              <div className="p-2.5 bg-[#FAF9F9] rounded-lg border border-red-500/10 flex flex-col justify-between">
+                <span className="text-[9px] text-slate-500 font-bold uppercase tracking-wider">Leverage Max</span>
+                <span className="text-xs font-extrabold text-slate-950 shrink-0 mt-1">1:100 Premium</span>
               </div>
-              <div className="p-2.5 bg-slate-950/50 rounded-lg border border-white/5 flex flex-col justify-between">
-                <span className="text-[9px] text-slate-400 font-medium uppercase tracking-wider">Req Margin</span>
-                <span className="text-xs font-bold text-white shrink-0 mt-1">1.0% SEC</span>
+              <div className="p-2.5 bg-[#FAF9F9] rounded-lg border border-red-500/10 flex flex-col justify-between">
+                <span className="text-[9px] text-slate-500 font-bold uppercase tracking-wider">Req Margin</span>
+                <span className="text-xs font-extrabold text-slate-950 shrink-0 mt-1">1.0% SEC</span>
               </div>
             </div>
           </div>
@@ -191,27 +191,27 @@ export default function TradingDashboard({ isHeroCompact = false }: { isHeroComp
 
         {/* Center column: Live Trading Chart */}
         <div className={isHeroCompact ? "col-span-12 md:col-span-8 flex flex-col justify-between space-y-4 h-full" : "col-span-12 md:col-span-8 lg:col-span-6 flex flex-col justify-between space-y-4 h-full"}>
-          <div className="flex justify-between items-center bg-slate-900/50 p-3 rounded-xl border border-white/10 gap-2">
+          <div className="flex justify-between items-center bg-red-500/5 p-3 rounded-xl border border-red-500/10 gap-2">
             <div>
-              <span className="text-[10px] sm:text-xs text-slate-400 font-mono uppercase tracking-wider block">Asset Selected</span>
-              <h4 className="font-display font-bold text-base sm:text-lg text-white leading-tight">{selectedPair.symbol}</h4>
+              <span className="text-[10px] sm:text-xs text-slate-500 font-mono uppercase tracking-wider block">Asset Selected</span>
+              <h4 className="font-display font-extrabold text-base sm:text-lg text-slate-950 leading-tight">{selectedPair.symbol}</h4>
             </div>
             <div className="text-right">
-              <span className="text-[10px] sm:text-xs text-slate-400 font-mono block">Trading Price</span>
-              <div className="text-lg sm:text-xl font-mono font-bold text-white tracking-wider leading-none mt-0.5">
+              <span className="text-[10px] sm:text-xs text-slate-500 font-mono block">Trading Price</span>
+              <div className="text-lg sm:text-xl font-mono font-bold text-primary-red tracking-wider leading-none mt-0.5">
                 {selectedPair.price}
               </div>
             </div>
           </div>
 
           {/* Render Vector Graph Chart */}
-          <div className="h-[140px] xs:h-44 sm:h-56 bg-slate-950/80 rounded-xl border border-white/5 p-2.5 sm:p-4 relative flex flex-col justify-between overflow-hidden">
+          <div className="h-[140px] xs:h-44 sm:h-56 bg-white rounded-xl border border-red-500/10 p-2.5 sm:p-4 relative flex flex-col justify-between overflow-hidden shadow-sm">
             {/* Grid lines */}
-            <div className="absolute inset-0 flex flex-col justify-between py-6 pointer-events-none opacity-20">
-              <div className="border-b border-slate-700 w-full" />
-              <div className="border-b border-slate-700 w-full" />
-              <div className="border-b border-slate-700 w-full" />
-              <div className="border-b border-slate-700 w-full" />
+            <div className="absolute inset-0 flex flex-col justify-between py-6 pointer-events-none opacity-25">
+              <div className="border-b border-red-500/5 w-full" />
+              <div className="border-b border-red-500/5 w-full" />
+              <div className="border-b border-red-500/5 w-full" />
+              <div className="border-b border-red-500/5 w-full" />
             </div>
 
             {/* Price tags */}
@@ -249,37 +249,39 @@ export default function TradingDashboard({ isHeroCompact = false }: { isHeroComp
                   cx="100"
                   cy={100 - chartData[chartData.length - 1]}
                   r="3.5"
-                  fill="#FF4D4D"
+                  fill="#E31E24"
                   className="animate-ping"
                 />
                 <circle
                   cx="100"
                   cy={100 - chartData[chartData.length - 1]}
                   r="2.5"
-                  fill="#FFFFFF"
+                  fill="#ffffff"
+                  stroke="#E31E24"
+                  strokeWidth="1.5"
                 />
               </svg>
             </div>
 
-            <div className="flex justify-between items-center text-[7.5px] xs:text-[9.5px] sm:text-[10.5px] font-mono text-slate-500 border-t border-white/5 pt-2 gap-2 mt-1">
+            <div className="flex justify-between items-center text-[7.5px] xs:text-[9.5px] sm:text-[10.5px] font-mono text-slate-500 border-t border-red-500/10 pt-2 gap-2 mt-1">
               <span className="flex items-center gap-1 min-w-0 truncate">
                 <LineChart className="w-2.5 h-2.5 sm:w-3 sm:h-3 text-red-500 shrink-0" /> 
-                <span className="truncate text-[7px] xs:text-[9px] sm:text-[10px] font-medium text-slate-400">Candlestick Vector Flow</span>
+                <span className="truncate text-[7px] xs:text-[9px] sm:text-[10px] font-bold text-slate-600">Candlestick Vector Flow</span>
               </span>
               <span className="shrink-0 text-[7px] xs:text-[9px] sm:text-[10px] text-slate-500">60s interval sampling</span>
             </div>
           </div>
 
           {/* Interactive Buy/Sell Buttons */}
-          <div className="space-y-3">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-white/5 pb-2.5 sm:border-0 sm:pb-0">
-              <label htmlFor="lot" className="text-xs text-slate-400 font-mono text-left block sm:inline">Lot Size Selection:</label>
+          <div className="space-y-3 text-left">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-red-500/10 pb-2.5 sm:border-0 sm:pb-0">
+              <label htmlFor="lot" className="text-xs text-slate-500 font-mono text-left block sm:inline font-bold">Lot Size Selection:</label>
               <div className="flex gap-1.5 flex-wrap">
                 {[0.01, 0.1, 1.0, 5.0].map((v) => (
                   <button 
                     key={v}
                     onClick={() => setLotSize(v)}
-                    className={`px-2.5 py-1 sm:py-0.5 rounded text-[10px] sm:text-xs font-mono border cursor-pointer ${lotSize === v ? 'bg-red-600 border-red-500 text-white' : 'bg-slate-900 border-white/5 text-slate-400 hover:text-white'}`}
+                    className={`px-2.5 py-1 sm:py-0.5 rounded text-[10px] sm:text-xs font-mono font-bold border cursor-pointer ${lotSize === v ? 'bg-primary-red border-red-500 text-white shadow-sm' : 'bg-white border-red-500/10 text-slate-600 hover:text-slate-900 hover:bg-red-500/5'}`}
                   >
                     {v.toFixed(2)}
                   </button>
@@ -287,21 +289,21 @@ export default function TradingDashboard({ isHeroCompact = false }: { isHeroComp
               </div>
             </div>
 
-            <div className="grid grid-cols-2 gap-3 sm:gap-4">
+            <div className="grid grid-cols-2 gap-3 sm:gap-4 font-display">
               <button
                 type="button"
                 onClick={() => handleOrder('BUY')}
-                className="bg-emerald-500 hover:bg-emerald-600 text-white py-2.5 sm:py-3 px-3 sm:px-4 rounded-xl font-display font-semibold text-xs sm:text-xs md:text-sm lg:text-sm xl:text-base transition-all shadow-lg hover:shadow-emerald-950/25 flex items-center justify-center gap-1.5 sm:gap-2 group cursor-pointer"
+                className="bg-white border-2 border-primary-red text-primary-red hover:bg-red-500/5 py-2.5 sm:py-3 px-3 sm:px-4 rounded-xl font-extrabold text-xs sm:text-xs md:text-sm lg:text-sm xl:text-base transition-all shadow-sm flex items-center justify-center gap-1.5 sm:gap-2 group cursor-pointer"
               >
-                <TrendingUp className="w-3.5 h-3.5 sm:w-4 sm:h-4 group-hover:-translate-y-0.5 transition-transform shrink-0" />
+                <TrendingUp className="w-3.5 h-3.5 sm:w-4 sm:h-4 group-hover:-translate-y-0.5 transition-transform shrink-0 text-primary-red" />
                 <span>BUY <span className="hidden sm:inline">(Instant)</span></span>
               </button>
               <button
                 type="button"
                 onClick={() => handleOrder('SELL')}
-                className="bg-primary-red hover:bg-red-700 text-white py-2.5 sm:py-3 px-3 sm:px-4 rounded-xl font-display font-semibold text-xs sm:text-xs md:text-sm lg:text-sm xl:text-base transition-all shadow-lg hover:shadow-red-950/25 flex items-center justify-center gap-1.5 sm:gap-2 group cursor-pointer"
+                className="bg-primary-red border-2 border-primary-red hover:bg-red-700 text-white py-2.5 sm:py-3 px-3 sm:px-4 rounded-xl font-extrabold text-xs sm:text-xs md:text-sm lg:text-sm xl:text-base transition-all shadow-sm flex items-center justify-center gap-1.5 sm:gap-2 group cursor-pointer"
               >
-                <TrendingDown className="w-3.5 h-3.5 sm:w-4 sm:h-4 group-hover:translate-y-0.5 transition-transform shrink-0" />
+                <TrendingDown className="w-3.5 h-3.5 sm:w-4 sm:h-4 group-hover:translate-y-0.5 transition-transform shrink-0 text-white" />
                 <span>SELL <span className="hidden sm:inline">(Instant)</span></span>
               </button>
             </div>
@@ -310,49 +312,49 @@ export default function TradingDashboard({ isHeroCompact = false }: { isHeroComp
 
         {/* Right column: Execution list & statistics */}
         <div className={isHeroCompact ? "col-span-12 flex flex-col sm:grid sm:grid-cols-3 gap-4 sm:space-y-0" : "col-span-12 md:col-span-12 lg:col-span-3 flex flex-col sm:grid sm:grid-cols-3 lg:flex lg:flex-col lg:justify-between gap-4 sm:space-y-0 lg:space-y-4 h-full"}>
-          <div className="bg-slate-900/60 p-4 rounded-xl border border-white/5 h-full flex flex-col justify-between">
-            <div>
-              <span className="text-xs text-slate-400 font-mono block mb-1">Simulated Net Equity PNL</span>
-              <div className={`text-2xl font-mono font-bold ${totalPnl >= 0 ? 'text-green-400' : 'text-red-400'}`}>
+          <div className="bg-white p-4 rounded-xl border border-red-500/10 h-full flex flex-col justify-between shadow-sm">
+            <div className="text-left animate-none">
+              <span className="text-xs text-slate-500 font-mono block mb-1">Simulated Net Equity PNL</span>
+              <div className={`text-2xl font-mono font-extrabold ${totalPnl >= 0 ? 'text-slate-950' : 'text-primary-red'}`}>
                 {totalPnl >= 0 ? '+' : ''}${totalPnl.toLocaleString('en-US', { minimumFractionDigits: 2 })}
               </div>
             </div>
-            <div className="text-[10px] text-slate-500 font-mono mt-2">
+            <div className="text-[10px] text-slate-500 font-mono mt-2 text-left">
               Active open orders: {openTrades.length}
             </div>
           </div>
 
-          <div className={`min-h-[140px] max-h-[220px] bg-slate-950/50 rounded-xl border border-white/5 p-3.5 flex flex-col ${openTrades.length > 0 ? 'overflow-y-auto' : 'overflow-hidden'}`}>
-            <div className="flex justify-between items-center text-[10px] font-mono text-slate-400 border-b border-white/5 pb-1.5 mb-2.5 shrink-0">
+          <div className={`min-h-[140px] max-h-[220px] bg-white rounded-xl border border-red-500/10 p-3.5 flex flex-col ${openTrades.length > 0 ? 'overflow-y-auto' : 'overflow-hidden'} shadow-sm`}>
+            <div className="flex justify-between items-center text-[10px] font-mono text-slate-500 border-b border-red-500/10 pb-1.5 mb-2.5 shrink-0">
               <span>Open Positions</span>
               <span>P&L USD</span>
             </div>
             {openTrades.length === 0 ? (
               <div className="flex-1 flex flex-col items-center justify-center text-center py-2">
-                <Coins className="w-5 h-5 text-slate-600 mb-1" />
-                <span className="text-xs text-slate-500 font-mono">No active simulator orders.</span>
-                <span className="text-[9px] text-slate-600 mt-0.5">Click BUY or SELL to trade.</span>
+                <Coins className="w-5 h-5 text-red-500/30 mb-1" />
+                <span className="text-xs text-slate-550 font-mono font-bold">No active simulator orders.</span>
+                <span className="text-[9px] text-slate-500 mt-0.5">Click BUY or SELL to trade.</span>
               </div>
             ) : (
               <div className="space-y-2">
                 {openTrades.map((t) => (
-                  <div key={t.id} className="flex items-center justify-between text-xs font-mono p-2 bg-slate-900/55 rounded-lg border border-white/5">
-                    <div>
+                  <div key={t.id} className="flex items-center justify-between text-xs font-mono p-2 bg-[#FAF9F9] rounded-lg border border-red-500/10">
+                    <div className="text-left">
                       <div className="flex items-center gap-1.5">
-                        <span className={`text-[9px] px-1 py-0.5 rounded font-bold ${t.type === 'BUY' ? 'bg-emerald-500/10 text-emerald-400' : 'bg-red-500/10 text-red-400'}`}>
+                        <span className={`text-[9px] px-1 py-0.5 rounded font-extrabold ${t.type === 'BUY' ? 'bg-red-500/10 text-primary-red' : 'bg-red-500/10 text-primary-red'}`}>
                           {t.type}
                         </span>
-                        <span className="text-white font-semibold">{t.pair}</span>
+                        <span className="text-slate-900 font-extrabold">{t.pair}</span>
                       </div>
                       <span className="text-[9px] text-slate-500 block">S:{t.size.toFixed(2)} @ {t.openPrice}</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <span className={`font-bold ${t.pnl >= 0 ? 'text-green-400' : 'text-red-400'}`}>
+                      <span className={`font-bold ${t.pnl >= 0 ? 'text-slate-800' : 'text-primary-red'}`}>
                         {t.pnl >= 0 ? '+' : ''}{t.pnl}
                       </span>
                       <button
                         onClick={() => handleClosePosition(t.id)}
-                        className="text-[9px] bg-slate-800 text-slate-300 hover:bg-slate-700 hover:text-white px-1.5 py-0.5 rounded cursor-pointer transition-colors"
+                        className="text-[9px] bg-red-600/10 text-primary-red hover:bg-primary-red hover:text-white px-1.5 py-0.5 rounded cursor-pointer transition-all border border-red-500/10 font-bold"
                       >
                         CLOSE
                       </button>
@@ -363,9 +365,9 @@ export default function TradingDashboard({ isHeroCompact = false }: { isHeroComp
             )}
           </div>
 
-          <div className="p-3.5 bg-red-600/5 rounded-xl border border-red-500/10 flex items-start gap-2.5">
+          <div className="p-3.5 bg-red-600/5 rounded-xl border border-red-500/10 flex items-start gap-2.5 text-left">
             <Info className="w-4 h-4 text-primary-red shrink-0 mt-0.5" />
-            <p className="text-[11px] text-slate-400 leading-normal">
+            <p className="text-[11px] text-slate-600 leading-normal">
               These charts are part of METRO Educational & Trading Academy's trading terminal system where students clear active certification phases.
             </p>
           </div>

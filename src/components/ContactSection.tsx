@@ -41,16 +41,16 @@ export default function ContactSection() {
   };
 
   return (
-    <div className="bg-[#030712] py-10 sm:py-16 lg:py-24">
+    <div className="bg-white py-10 sm:py-16 lg:py-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Title Group */}
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-3.5">
           <span className="text-xs font-mono font-bold tracking-widest text-primary-red uppercase block">Admissions Portal</span>
-          <h2 className="font-display font-extrabold text-3xl sm:text-4xl md:text-5xl text-white tracking-tight leading-tight md:leading-none">
+          <h2 className="font-display font-extrabold text-3xl sm:text-4xl md:text-5xl text-slate-950 tracking-tight leading-tight md:leading-none">
             Secure Your Placement Desk
           </h2>
-          <p className="text-sm md:text-base text-slate-400 font-sans leading-relaxed">
+          <p className="text-sm md:text-base text-slate-600 font-sans leading-relaxed">
             Register your interest, select a specialized career channel, and coordinate directly with our regional academic advisory core. Only serious candidates are selected for physical desk slots.
           </p>
         </div>
@@ -59,41 +59,41 @@ export default function ContactSection() {
           
           {/* Left Column: Campus metadata & contacts */}
           <div className="lg:col-span-5 space-y-6 text-left">
-            <div className="glass-card rounded-2xl p-6 border-red-500/10 space-y-6">
-              <h3 className="font-display font-bold text-lg text-white">Islamabad Corporate Headquarters</h3>
+            <div className="bg-[#FAF9F9] rounded-2xl p-6 border border-red-500/10 space-y-6 shadow-sm">
+              <h3 className="font-display font-extrabold text-lg text-slate-950">Islamabad Corporate Headquarters</h3>
               
               <div className="space-y-4">
                 <div className="flex items-start gap-4">
-                  <div className="p-2.5 bg-red-600/10 text-primary-red rounded-xl border border-red-500/20 shrink-0">
+                  <div className="p-2.5 bg-red-600/10 text-primary-red rounded-xl border border-red-500/15 shrink-0">
                     <MapPin className="w-5 h-5" />
                   </div>
                   <div className="font-sans">
-                    <h4 className="text-xs font-semibold text-slate-300 font-mono uppercase tracking-wider">Institutional Campus</h4>
-                    <p className="text-xs text-slate-400 mt-1 leading-normal">
+                    <h4 className="text-xs font-bold text-slate-950 font-mono uppercase tracking-wider">Institutional Campus</h4>
+                    <p className="text-xs text-slate-600 mt-1 leading-normal">
                       Islamabad, Pakistan.
                     </p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="p-2.5 bg-red-600/10 text-primary-red rounded-xl border border-red-500/20 shrink-0">
+                  <div className="p-2.5 bg-red-600/10 text-primary-red rounded-xl border border-red-500/15 shrink-0">
                     <Phone className="w-5 h-5" />
                   </div>
                   <div className="font-sans">
-                    <h4 className="text-xs font-semibold text-slate-300 font-mono uppercase tracking-wider">Registrations Call</h4>
-                    <p className="text-xs text-slate-400 mt-1 font-mono tracking-wider">
+                    <h4 className="text-xs font-bold text-slate-950 font-mono uppercase tracking-wider">Registrations Call</h4>
+                    <p className="text-xs text-slate-600 mt-1 font-mono tracking-wider">
                       +92 337 4442000 / +92 337 4443000
                     </p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="p-2.5 bg-red-600/10 text-primary-red rounded-xl border border-red-500/20 shrink-0">
+                  <div className="p-2.5 bg-red-600/10 text-primary-red rounded-xl border border-red-500/15 shrink-0">
                     <Mail className="w-5 h-5" />
                   </div>
                   <div className="font-sans">
-                    <h4 className="text-xs font-semibold text-slate-300 font-mono uppercase tracking-wider">Academic Queries</h4>
-                    <p className="text-xs text-slate-400 mt-1 font-mono">
+                    <h4 className="text-xs font-bold text-slate-950 font-mono uppercase tracking-wider">Academic Queries</h4>
+                    <p className="text-xs text-slate-600 mt-1 font-mono">
                       metaacademy313@gmail.com
                     </p>
                   </div>
@@ -104,7 +104,7 @@ export default function ContactSection() {
             {/* Quick reminder card */}
             <div className="p-5 bg-red-600/5 rounded-2xl border border-red-500/10 space-y-2">
               <span className="text-xs font-mono font-bold text-primary-red block uppercase">Admissions Guideline:</span>
-              <p className="text-xs text-[#94A3B8] leading-normal font-sans">
+              <p className="text-xs text-slate-600 leading-normal font-sans">
                 Due to restricted seating limits in our live institutional FX trading rooms, desk vacancies are prioritized based on profile eligibility and enrollment date timestamps. Secure your slot early.
               </p>
             </div>
@@ -112,15 +112,15 @@ export default function ContactSection() {
 
           {/* Right Column: Multi-field premium Form */}
           <div className="lg:col-span-7">
-            <div className="glass-card rounded-2xl p-6 sm:p-8 border-red-500/10 relative">
+            <div className="bg-[#FAF9F9] rounded-2xl p-6 sm:p-8 border border-red-500/10 relative shadow-sm">
               <div className="absolute top-0 right-0 w-48 h-48 bg-red-600/5 rounded-full filter blur-[100px] pointer-events-none" />
 
               {complete ? (
                 <div className="text-center py-12 space-y-4">
-                  <CheckCircle2 className="w-14 h-14 text-emerald-400 mx-auto animate-bounce" />
-                  <h3 className="font-display font-extrabold text-xl text-white">Enrollment Slate Ticketed</h3>
-                  <p className="text-xs text-slate-400 max-w-md mx-auto leading-relaxed font-sans">
-                    Thank you, <strong className="text-white">{formData.name}</strong>. Your executive credentials have been logged into our admissions directory under ticket: <strong className="text-white font-mono">MET-#{Date.now().toString().slice(-6)}</strong>. An educational advisor will secure a placement evaluation route with you shortly.
+                  <CheckCircle2 className="w-14 h-14 text-primary-red mx-auto animate-bounce" />
+                  <h3 className="font-display font-extrabold text-xl text-slate-950">Enrollment Slate Ticketed</h3>
+                  <p className="text-xs text-slate-600 max-w-md mx-auto leading-relaxed font-sans">
+                    Thank you, <strong className="text-slate-950">{formData.name}</strong>. Your executive credentials have been logged into our admissions directory under ticket: <strong className="text-slate-950 font-mono">MET-#{Date.now().toString().slice(-6)}</strong>. An educational advisor will secure a placement evaluation route with you shortly.
                   </p>
                 </div>
               ) : (
@@ -128,7 +128,7 @@ export default function ContactSection() {
                   
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div className="space-y-1.5">
-                      <label htmlFor="name" className="text-[10px] font-mono tracking-wider text-slate-400 uppercase font-bold">Candidate Name</label>
+                      <label htmlFor="name" className="text-[10px] font-mono tracking-wider text-slate-500 uppercase font-bold">Candidate Name</label>
                       <input 
                         id="name"
                         type="text" 
@@ -136,11 +136,11 @@ export default function ContactSection() {
                         placeholder="e.g. Hammad Qureshi"
                         value={formData.name}
                         onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                        className="w-full bg-[#030712] border border-white/10 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-primary-red font-sans"
+                        className="w-full bg-white border border-red-500/10 hover:border-red-500/20 rounded-xl px-4 py-2.5 text-xs text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-primary-red font-sans"
                       />
                     </div>
                     <div className="space-y-1.5">
-                      <label htmlFor="phone" className="text-[10px] font-mono tracking-wider text-slate-400 uppercase font-bold">Contact Number</label>
+                      <label htmlFor="phone" className="text-[10px] font-mono tracking-wider text-slate-500 uppercase font-bold">Contact Number</label>
                       <input 
                         id="phone"
                         type="tel" 
@@ -148,13 +148,13 @@ export default function ContactSection() {
                         placeholder="e.g. +92 333 1254768"
                         value={formData.phone}
                         onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                        className="w-full bg-[#030712] border border-white/10 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-primary-red font-mono"
+                        className="w-full bg-white border border-red-500/10 hover:border-red-500/20 rounded-xl px-4 py-2.5 text-xs text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-primary-red font-mono"
                       />
                     </div>
                   </div>
 
                   <div className="space-y-1.5">
-                    <label htmlFor="email" className="text-[10px] font-mono tracking-wider text-slate-400 uppercase font-bold">Active Email Address</label>
+                    <label htmlFor="email" className="text-[10px] font-mono tracking-wider text-slate-500 uppercase font-bold">Active Email Address</label>
                     <input 
                       id="email"
                       type="email" 
@@ -162,14 +162,14 @@ export default function ContactSection() {
                       placeholder="e.g. hammad@tradingdesk.com"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      className="w-full bg-[#030712] border border-white/10 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-primary-red font-mono"
+                      className="w-full bg-white border border-red-500/10 hover:border-red-500/20 rounded-xl px-4 py-2.5 text-xs text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-primary-red font-mono"
                     />
                   </div>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     {/* ENHANCED Course dropdown selector with animation & sub-option design */}
                     <div className="space-y-1.5 relative">
-                      <label className="text-[10px] font-mono tracking-wider text-slate-400 uppercase font-bold">Select Course Path</label>
+                      <label className="text-[10px] font-mono tracking-wider text-slate-500 uppercase font-bold">Select Course Path</label>
                       
                       <div className="relative">
                         <button
@@ -179,7 +179,7 @@ export default function ContactSection() {
                             setIsCourseOpen(!isCourseOpen);
                             setIsExperienceOpen(false);
                           }}
-                          className="w-full bg-[#030712] border border-white/10 hover:border-red-500/25 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-primary-red font-sans flex items-center justify-between transition-all cursor-pointer text-left"
+                          className="w-full bg-white border border-red-500/10 hover:border-primary-red rounded-xl px-4 py-2.5 text-xs text-slate-800 focus:outline-none focus:border-primary-red font-sans flex items-center justify-between transition-all cursor-pointer text-left"
                         >
                           <span className="truncate">
                             {COURSES.find(c => c.slug === formData.course)?.title || "Select Academy Course"}
@@ -194,7 +194,7 @@ export default function ContactSection() {
                               animate={{ opacity: 1, y: 0, scale: 1 }}
                               exit={{ opacity: 0, y: 10, scale: 0.98 }}
                               transition={{ duration: 0.15 }}
-                              className="absolute z-20 mt-1.5 w-full bg-[#090d16]/95 border border-white/10 rounded-xl shadow-2xl backdrop-blur-md max-h-56 overflow-y-auto divide-y divide-white/[0.03] overflow-hidden"
+                              className="absolute z-20 mt-1.5 w-full bg-white border border-red-500/15 rounded-xl shadow-2xl max-h-56 overflow-y-auto divide-y divide-red-500/5 overflow-hidden"
                             >
                               {COURSES.map(c => {
                                 const isSelected = formData.course === c.slug;
@@ -207,13 +207,13 @@ export default function ContactSection() {
                                       setFormData({ ...formData, course: c.slug });
                                       setIsCourseOpen(false);
                                     }}
-                                    className={`w-full text-left px-4 py-3 text-xs flex items-center justify-between transition-all hover:bg-red-500/10 cursor-pointer ${isSelected ? 'text-white bg-red-600/5 font-medium' : 'text-slate-400'}`}
+                                    className={`w-full text-left px-4 py-3 text-xs flex items-center justify-between transition-all hover:bg-red-500/5 cursor-pointer ${isSelected ? 'text-primary-red bg-red-500/10 font-bold' : 'text-slate-600'}`}
                                   >
                                     <span className="flex items-center gap-2 truncate">
                                       <span className={`w-1.5 h-1.5 rounded-full ${isSelected ? 'bg-primary-red' : 'bg-transparent'}`} />
                                       <span className="truncate">{c.title}</span>
                                       {c.isFlagship && (
-                                        <span className="text-[8px] font-mono leading-none tracking-tight text-amber-400 bg-amber-400/10 px-1.5 py-0.5 rounded border border-amber-500/15 shrink-0 uppercase font-semibold">
+                                        <span className="text-[8px] font-mono leading-none tracking-tight text-primary-red bg-red-600/10 px-1.5 py-0.5 rounded border border-red-500/15 shrink-0 uppercase font-bold">
                                           Flagship
                                         </span>
                                       )}
@@ -230,7 +230,7 @@ export default function ContactSection() {
 
                     {/* ENHANCED Experience rating slider/option with animation & sub-option design */}
                     <div className="space-y-1.5 relative">
-                      <label className="text-[10px] font-mono tracking-wider text-slate-400 uppercase font-bold">Experience Rating</label>
+                      <label className="text-[10px] font-mono tracking-wider text-slate-500 uppercase font-bold">Experience Rating</label>
                       
                       <div className="relative">
                         <button
@@ -240,7 +240,7 @@ export default function ContactSection() {
                             setIsExperienceOpen(!isExperienceOpen);
                             setIsCourseOpen(false);
                           }}
-                          className="w-full bg-[#030712] border border-white/10 hover:border-red-500/25 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-primary-red font-sans flex items-center justify-between transition-all cursor-pointer text-left"
+                          className="w-full bg-white border border-red-500/10 hover:border-primary-red rounded-xl px-4 py-2.5 text-xs text-slate-800 focus:outline-none focus:border-primary-red font-sans flex items-center justify-between transition-all cursor-pointer text-left"
                         >
                           <span className="truncate">
                             {EXPERIENCE_OPTIONS.find(opt => opt.value === formData.experience)?.label || "Select Level"}
@@ -255,7 +255,7 @@ export default function ContactSection() {
                               animate={{ opacity: 1, y: 0, scale: 1 }}
                               exit={{ opacity: 0, y: 10, scale: 0.98 }}
                               transition={{ duration: 0.15 }}
-                              className="absolute z-20 mt-1.5 w-full bg-[#090d16]/95 border border-white/10 rounded-xl shadow-2xl backdrop-blur-md divide-y divide-white/[0.03] overflow-hidden"
+                              className="absolute z-20 mt-1.5 w-full bg-white border border-red-500/15 rounded-xl shadow-2xl overflow-hidden divide-y divide-red-500/5"
                             >
                               {EXPERIENCE_OPTIONS.map(opt => {
                                 const isSelected = formData.experience === opt.value;
@@ -268,7 +268,7 @@ export default function ContactSection() {
                                       setFormData({ ...formData, experience: opt.value });
                                       setIsExperienceOpen(false);
                                     }}
-                                    className={`w-full text-left px-4 py-3 text-xs flex items-center justify-between transition-all hover:bg-red-500/10 cursor-pointer ${isSelected ? 'text-white bg-red-600/5 font-medium' : 'text-slate-400'}`}
+                                    className={`w-full text-left px-4 py-3 text-xs flex items-center justify-between transition-all hover:bg-red-500/5 cursor-pointer ${isSelected ? 'text-primary-red bg-red-500/10 font-bold' : 'text-slate-600'}`}
                                   >
                                     <span className="flex items-center gap-2 truncate">
                                       <span className={`w-1.5 h-1.5 rounded-full ${isSelected ? 'bg-primary-red' : 'bg-transparent'}`} />
@@ -286,20 +286,20 @@ export default function ContactSection() {
                   </div>
 
                   <div className="space-y-1.5">
-                    <label htmlFor="message" className="text-[10px] font-mono tracking-wider text-slate-400 uppercase font-bold">Additional Inquiries or Target Band/Goals</label>
+                    <label htmlFor="message" className="text-[10px] font-mono tracking-wider text-slate-500 uppercase font-bold">Additional Inquiries or Target Band/Goals</label>
                     <textarea 
                       id="message"
                       rows={4}
                       placeholder="Comment on your unique background, timeline restrictions, or target CIE grades..."
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                      className="w-full bg-[#030712] border border-white/10 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-primary-red font-sans"
+                      className="w-full bg-white border border-red-500/10 hover:border-red-500/20 rounded-xl px-4 py-2.5 text-xs text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-primary-red font-sans"
                     />
                   </div>
 
                   <button
                     type="submit"
-                    className="w-full bg-primary-red hover:bg-red-700 text-white font-display font-bold text-xs py-3 rounded-xl transition-all shadow-md hover:shadow-red-950/20 flex items-center justify-center gap-2 cursor-pointer"
+                    className="w-full bg-primary-red hover:bg-red-700 text-white font-display font-bold text-xs py-3 rounded-xl transition-all shadow-md flex items-center justify-center gap-2 cursor-pointer"
                   >
                     <Send className="w-4 h-4" />
                     <span>Submit Secured Application</span>

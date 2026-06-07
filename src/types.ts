@@ -18,7 +18,6 @@ export interface Course {
     avatar: string;
   };
   certification: string;
-  price: string;
   isFlagship: boolean;
   faq: { q: string; a: string }[];
 }
